@@ -1,0 +1,6 @@
+# Words left out when a question is compared with the example questions: politeness and words that
+# only lead into the request ("Tak já chci Canvu" is compared as "chci Canvu").
+# One word per line, written as questions use it; compared by lemma.
+prosím
+tak
+já

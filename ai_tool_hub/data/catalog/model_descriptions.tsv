@@ -1,0 +1,14 @@
+# Sentences naming the models of the AI assistants, from the most capable down (November 2026).
+# One tool per line: the catalog name, then the sentence. Migration model-names-3 adds the sentence
+# to the tool's description, so existing databases keep their data and edits made in the app; later
+# changes go through the app or the nightly review.
+ChatGPT	Modely OpenAI GPT-6 od nejvýkonnějšího: GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra a nejlevnější GPT-6 Luna.
+Claude	Modely od nejvýkonnějšího: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 a nejrychlejší Haiku 5.5; Claude Mythos 5.2 je jen pro ověřené organizace.
+DeepSeek	Aktuální řada modelů je DeepSeek-V4.1.
+Gemini	Modely od nejvýkonnějšího: Gemini 4 Carbon pro hluboké uvažování, Gemini 4 Neon ze střední třídy, nejlehčí Gemini 4 Hydrogen a rychlý Gemini 3.8 Flash.
+Grok	Aktuální model je Grok 4.7.
+Meta AI	Modely Meta Muse: Muse Wonder, Muse Spark a nejmenší Muse Ember.
+Claude Code	Pracuje s modely Claude (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5).
+Codex	Pracuje s modely OpenAI GPT-6 (Astra, Sol, Terra, Luna).
+Mistral	Hlavní model je Mistral Large 4 s otevřenými vahami.
+Qwen	Aktuální řada modelů je Qwen3.8.

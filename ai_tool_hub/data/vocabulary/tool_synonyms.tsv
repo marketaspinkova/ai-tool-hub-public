@@ -1,0 +1,67 @@
+# Other names for catalog tools. One tool per line: the catalog name first, then its other names
+# and the inflected forms people write (Codexu, Canvou), separated by tabs. Case and diacritics do
+# not matter, and names are compared word by word, so list every form that should be recognized.
+#
+# A name listed for several tools is ambiguous: when a question uses it and the conversation
+# does not make the tool clear, the chatbot asks which one is meant, offering the tools in
+# the order of their lines here.
+
+# Copilot usually means Microsoft 365 Copilot, so its line comes first.
+Microsoft 365 Copilot	Microsoft 365 Copilotu	Microsoft 365 Copilotem	Microsoft 365 Copilotovi	M365 Copilot	M365 Copilotu	M365 Copilotem	M365 Copilotovi	Copilot pro Microsoft 365	Office Copilot	Office Copilotu	Office Copilotem	Office Copilotovi	Copilot	Copilotu	Copilotem	Copilotovi
+GitHub Copilot	GitHub Copilotu	GitHub Copilotem	GitHub Copilotovi	GH Copilot	GH Copilotu	GH Copilotem	GH Copilotovi	Copilot CLI	GitHub Copilot CLI	Copilot	Copilotu	Copilotem	Copilotovi
+Microsoft Copilot Studio	Copilot Studio	Copilot	Copilotu	Copilotem	Copilotovi
+
+Adobe Firefly	Firefly
+AutoGen	AutoGenu	AutoGenem	AutoGenovi
+Beautiful.ai	Beautiful AI
+Bolt.new	Bolt	Boltu	Boltem	Boltovi
+Canva	Canvy	Canvě	Canvu	Canvou	Canva Magic Studio	Magic Studio
+ChatGPT	ChatGPTu	ChatGPTem	ChatGPTovi	Chat GPT	ChatGPTčko	četgpt	četgptu	četgptem	četgptovi
+Claude	Clauda	Claudovi	Claudem	Claude.ai
+Codex	Codexu	Codexem	Codexovi
+Consensus	Consensusu	Consensusem	Consensusovi
+Copy.ai	CopyAI
+Cursor	Cursoru	Cursorem	Cursorovi
+DataRobot	DataRobotu	DataRobotem	DataRobotovi
+DeepL	DeepLu	DeepLem	DeepLovi
+DeepSeek	DeepSeeku	DeepSeekem	DeepSeekovi
+Descript	Descriptu	Descriptem	Descriptovi
+Devin Desktop	Devin Desktopu	Devin Desktopem	Devin Desktopovi	Windsurf	Windsurfu	Windsurfem	Windsurfovi
+ElevenLabs	ElevenLabsu	ElevenLabsem	ElevenLabsovi
+Elicit	Elicitu	Elicitem	Elicitovi
+Figma AI	Figma	Figmy	Figmě	Figmu	Figmou
+Fireflies.ai	Fireflies	Firefliesu	Firefliesem	Firefliesovi
+FLUX	FLUXu	FLUXem	FLUXovi
+Gamma	Gammy	Gammě	Gammu	Gammou
+Gemini	Google Gemini	Bard	Bardu	Bardem	Bardovi
+Gemini Notebook	NotebookLM	NotebookLMu	NotebookLMem	NotebookLMovi
+Google Cloud Platform	Google Cloud Platformu	Google Cloud Platformem	Google Cloud Platformovi	GCP	Google Cloud	Google Cloudu	Google Cloudem	Google Cloudovi	Vertex AI
+GPT Image	DALL-E	DALL·E	Dalle
+Grok	Groku	Grokem	Grokovi
+HeyGen	HeyGenu	HeyGenem	HeyGenovi
+Ideogram	Ideogramu	Ideogramem	Ideogramovi
+Jasper	Jasperu	Jasperem	Jasperovi
+Julius AI	Julius	Juliusu	Juliusem	Juliusovi
+LangChain	LangChainu	LangChainem	LangChainovi
+Llama	Llamy	Llamě	Llamu	Llamou
+LlamaIndex	LlamaIndexu	LlamaIndexem	LlamaIndexovi
+LM Studio	LMStudio
+Lokální LLM	lokální model	lokální modelu	lokální modelem	lokální modelovi	lokální jazykový model	lokální jazykový modelu	lokální jazykový modelem	lokální jazykový modelovi	local LLM
+Luma Dream Machine	Luma	Lumy	Lumě	Lumu	Lumou	Dream Machine
+Mistral	Mistralu	Mistralem	Mistralovi
+Mistral Vibe	Le Chat	Le Chatu	Le Chatem	Le Chatovi
+n8n	n8n.io
+Notion AI	Notion	Notionu	Notionem	Notionovi
+Ollama	Ollamy	Ollamě	Ollamu	Ollamou
+Otter.ai	Otter	Otteru	Otterem	Otterovi
+Pika	Piky	Pikě	Piku	Pikou
+Power BI	PowerBI
+Qwen	Qwenu	Qwenem	Qwenovi
+Replit Agent	Replit Agentu	Replit Agentem	Replit Agentovi	Replit	Replitu	Replitem	Replitovi
+Semantic Scholar	Semantic Scholaru	Semantic Scholarem	Semantic Scholarovi
+Stable Diffusion	Stable Diffusionu	Stable Diffusionem	Stable Diffusionovi
+Synthesia	Synthesiy	Synthesiě	Synthesiu	Synthesiou
+Whisper	Whisperu	Whisperem	Whisperovi
+Work IQ MCP server	Work IQ MCP serveru	Work IQ MCP serverem	Work IQ MCP serverovi	Work IQ	WorkIQ	WorkIQu	WorkIQem	WorkIQovi	work_iq
+Writesonic	Writesonicu	Writesonicem	Writesonicovi
+Zapier	Zapieru	Zapierem	Zapierovi

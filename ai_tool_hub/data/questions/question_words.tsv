@@ -1,0 +1,8 @@
+# Phrases that show what a question asks for. One kind and its phrases per line, separated by
+# tabs; a phrase is found when its words occur in the question in this order, compared by lemma.
+# recommendation: which tool is best or suitable (the app then writes the list of tools);
+# all_details: every detail of a tool; tips, limits: details a recommendation question asks for.
+recommendation	nejlepší	nejvhodnější	doporučit	doporučení	doporučený	vhodný	hodit se	co použít
+all_details	všechny údaje	všechny informace	všechny detaily	vše o	kompletní	detail	podrobnost
+tips	tip	tipy	tipů	rada	jak ho používat	jak ji používat	jak je používat	jak ho využít	jak ji využít	jak je využít
+limits	omezení	limit	limity	nevýhoda	úskalí	riziko	nedostatek

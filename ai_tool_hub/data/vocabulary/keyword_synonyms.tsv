@@ -1,0 +1,20 @@
+# Words that mean the same when choosing catalog tools for a question. One keyword per line:
+# the keyword first, then its synonyms, separated by tabs. Each entry is a single word.
+# Case and diacritics do not matter. Inflected forms (obrázky, obrázků) are handled by the
+# Czech dictionary, so list only synonyms, slang and forms the dictionary misses
+# (the tests flag entries the dictionary already covers).
+prezentace	prezentací	prezentacemi	presentace	slidy	slajdy	snímky	deck
+obrázek	grafiku	fotka	fotografie	grafika	ilustrace	vizuál
+video	klip	klipy	animace
+přepis	přepsat	transkripce	titulky
+schůzka	porada	meeting	meetingu	meetingy
+překlad	přeložit	překladač
+programování	kód	kódování	coding
+analýza	analyzovat	report	reporty	reporting	dashboard
+automatizace	automatizovat	workflow	integrace	propojení
+psaní	napsat	text	copywriting	článek
+marketing	kampaň	reklama	inzerce
+hlas	řeč	dabing	namluvit	audio	podcast
+hudba	písnička	skladba	song
+rešerše	výzkum	studie	vyhledávání	vyhledat
+bezplatný	zdarma	zadarmo	free

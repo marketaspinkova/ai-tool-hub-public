@@ -1,0 +1,130 @@
+{
+ "id": "catalog-review-2026-11-29",
+ "reviewed_at": "2026-11-29T01:48:23+00:00",
+ "notes": [
+  "U 32 nástrojů ověřen alespoň jeden údaj. Otevřené mezery se netýkaly žádného nástroje v katalogu.",
+  "Změny Adobe Firefly a Beautiful.ai se uložily při noční kontrole, ostatní byly schváleny následně."
+ ],
+ "changes": [
+  {
+   "tool": "Adobe Firefly",
+   "field": "pricing",
+   "before": "Placený tarif",
+   "after": "Freemium",
+   "reason": "Licenční model změněn na Freemium.",
+   "sources": [
+    "https://www.adobe.com/products/firefly/plans.html"
+   ],
+   "applied_during_review": true
+  },
+  {
+   "tool": "Beautiful.ai",
+   "field": "price",
+   "before": "",
+   "after": "Team 40 USD za uživatele měsíčně při roční platbě. Ceník 11/2026.",
+   "reason": "Doplněna cena tarifu Team, 40 USD za uživatele měsíčně při roční fakturaci.",
+   "sources": [
+    "https://www.beautiful.ai/pricing"
+   ],
+   "applied_during_review": true
+  },
+  {
+   "tool": "NotebookLM",
+   "field": "pricing",
+   "before": "Placený tarif",
+   "after": "Freemium",
+   "reason": "NotebookLM přejmenován na Gemini Notebook; licenční model Freemium; zdroje umí vyhledat na webu a na Disku Google.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=cs"
+   ]
+  },
+  {
+   "tool": "NotebookLM",
+   "field": "description",
+   "before": "Nástroj Google pro práci s vlastními podklady. Odpovídá jen z nahraných dokumentů s odkazy na konkrétní místa, vytváří shrnutí, studijní materiály a audio přehledy.",
+   "after": "Výzkumný nástroj Google dříve známý jako NotebookLM. Pracuje s podklady, odkazuje na konkrétní místa ve zdrojích a vytváří shrnutí, studijní materiály a audio přehledy. Zdroje umí vyhledat na webu nebo na Disku Google.",
+   "reason": "NotebookLM přejmenován na Gemini Notebook; licenční model Freemium; zdroje umí vyhledat na webu a na Disku Google.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=cs"
+   ]
+  },
+  {
+   "tool": "NotebookLM",
+   "field": "limits",
+   "before": "Odpovídá jen z nahraných zdrojů, obecné znalosti nedoplní. Počet zdrojů v notebooku je omezený. Firemní dokumenty jen ve schválené firemní verzi.",
+   "after": "Počet zdrojů v notebooku je omezený a závisí na tarifu. Firemní dokumenty jen ve schválené firemní verzi.",
+   "reason": "NotebookLM přejmenován na Gemini Notebook; licenční model Freemium; zdroje umí vyhledat na webu a na Disku Google.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=cs"
+   ]
+  },
+  {
+   "tool": "NotebookLM",
+   "field": "name",
+   "before": "NotebookLM",
+   "after": "Gemini Notebook",
+   "reason": "NotebookLM přejmenován na Gemini Notebook; licenční model Freemium; zdroje umí vyhledat na webu a na Disku Google.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+    "https://support.google.com/gemininotebook/answer/16215270?hl=cs"
+   ]
+  },
+  {
+   "tool": "DeepL Write",
+   "field": "limits",
+   "before": "Podporuje méně jazyků než překladač, dostupnost češtiny ověřte. Nevytváří nový obsah, jen upravuje existující.",
+   "after": "DeepL Write v oficiálním seznamu podporovaných jazyků češtinu neuvádí. Nevytváří nový obsah, jen upravuje existující.",
+   "reason": "Upřesněna podpora češtiny.",
+   "sources": [
+    "https://support.deepl.com/hc/cs/articles/6318834492700"
+   ]
+  },
+  {
+   "tool": "n8n",
+   "field": "price",
+   "before": "Community edice zdarma při vlastním provozu, cloud od přibližně 20 € měsíčně, Business 800 € měsíčně. Ceník 11/2026.",
+   "after": "Community edice zdarma při vlastním provozu. Cloud Starter 20 € měsíčně a Business pro vlastní provoz 667 € měsíčně, obojí při roční fakturaci. Ceník 11/2026.",
+   "reason": "Upřesněny ceny, fakturace a způsob provozu.",
+   "sources": [
+    "https://n8n.io/pricing/"
+   ]
+  },
+  {
+   "tool": "Bolt.new",
+   "field": "price",
+   "before": "",
+   "after": "Pro 25 USD měsíčně při měsíční fakturaci. Ceník 11/2026.",
+   "reason": "Doplněna cena tarifu Pro.",
+   "sources": [
+    "https://bolt.new/pricing"
+   ]
+  },
+  {
+   "tool": "Lovable",
+   "field": "price",
+   "before": "",
+   "after": "Pro 25 USD měsíčně za 100 kreditů měsíčně. Ceník 11/2026.",
+   "reason": "Doplněna cena tarifu Pro.",
+   "sources": [
+    "https://lovable.dev/pricing"
+   ]
+  },
+  {
+   "tool": "Midjourney",
+   "field": "price",
+   "before": "",
+   "after": "Basic 10 USD měsíčně nebo 96 USD ročně. Ceník 11/2026.",
+   "reason": "Doplněna cena tarifu Basic.",
+   "sources": [
+    "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+   ]
+  }
+ ]
+}

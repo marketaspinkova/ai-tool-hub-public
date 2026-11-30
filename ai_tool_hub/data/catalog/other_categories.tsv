@@ -1,0 +1,23 @@
+# A tool's categories besides its main one: the tool's name, then each further category, tab-separated.
+# Added to tools that have none yet (migration other-categories); edits in the app are kept.
+Claude Code	AI asistenti
+Codex	AI asistenti
+Cursor	AI asistenti
+GitHub Copilot	AI asistenti
+Devin Desktop	AI asistenti
+Claude	Jazykové modely
+ChatGPT	Jazykové modely
+Gemini	Jazykové modely
+DeepSeek	Jazykové modely
+Grok	Jazykové modely
+Perplexity	AI asistenti
+Microsoft 365 Copilot	Produktivita a automatizace	Prezentace
+Canva	Obrázky a design
+Descript	Video
+Otter.ai	Hlas a hudba
+Fireflies.ai	Hlas a hudba
+Notion AI	Psaní, marketing a překlad
+Ollama	Vývoj AI aplikací
+LM Studio	Vývoj AI aplikací
+Microsoft Copilot Studio	Vývoj AI aplikací
+n8n	Vývoj AI aplikací

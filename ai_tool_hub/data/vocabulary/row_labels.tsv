@@ -1,0 +1,16 @@
+# Field labels the model may use when it pastes catalog rows into an answer, besides the app's own
+# field names: Czech variants and English translations. One per line.
+Cenový tarif
+Cenová úprava
+Cenový model
+Tarif
+Licence firmy
+Licence společnosti
+Limity
+Name
+Category
+Description
+Pricing
+Company license
+Tips
+Limits

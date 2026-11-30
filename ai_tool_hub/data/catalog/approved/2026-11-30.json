@@ -1,0 +1,59 @@
+{
+ "id": "catalog-review-2026-11-30",
+ "reviewed_at": "2026-11-30T02:02:12.926216+00:00",
+ "notes": [
+  "Report zachycuje schválené změny katalogu z kontroly 30. listopadu 2026. U 9 nástrojů byl ověřen alespoň jeden údaj."
+ ],
+ "changes": [
+  {
+   "tool": "Gamma",
+   "field": "limits",
+   "before": "Texty bývají obecné a vyžadují úpravy. Export do PowerPointu nemusí zachovat vzhled. Údaje vložené AI ověřte.",
+   "after": "Texty bývají obecné a vyžadují úpravy. Export do PowerPointu nemusí zachovat vzhled. Údaje vložené AI ověřte. Bezplatný tarif umožňuje vytvořit nejvýše 10 snímků na jedno zadání.",
+   "reason": "Doplněn limit počtu snímků na zadání v bezplatném tarifu.",
+   "sources": [
+    "https://gamma.app/pricing"
+   ]
+  },
+  {
+   "tool": "Descript",
+   "field": "limits",
+   "before": "Kvalita přepisu češtiny může být nižší než u angličtiny, ověřte ji na vzorku.",
+   "after": "Kvalita přepisu češtiny může být nižší než u angličtiny, ověřte ji na vzorku. Bezplatný tarif zahrnuje 60 minut zpracovaných médií měsíčně na editora.",
+   "reason": "Doplněn měsíční limit zpracovaných médií v bezplatném tarifu.",
+   "sources": [
+    "https://www.descript.com/pricing"
+   ]
+  },
+  {
+   "tool": "Fireflies.ai",
+   "field": "price",
+   "before": "",
+   "after": "Business 19 USD za uživatele měsíčně při roční fakturaci. Ceník 11/2026.",
+   "reason": "Doplněna cena tarifu Business při roční fakturaci.",
+   "sources": [
+    "https://fireflies.ai/pricing"
+   ]
+  },
+  {
+   "tool": "Make",
+   "field": "limits",
+   "before": "Složité scénáře se hůř udržují. Cena roste s počtem operací.",
+   "after": "Složité scénáře se hůř udržují. Cena roste s počtem operací. Bezplatný tarif zahrnuje 1 000 kreditů měsíčně.",
+   "reason": "Doplněn měsíční limit kreditů v bezplatném tarifu.",
+   "sources": [
+    "https://www.make.com/pricing"
+   ]
+  },
+  {
+   "tool": "Zapier",
+   "field": "limits",
+   "before": "Cena roste s počtem úloh. Složité větvení se hůř udržuje.",
+   "after": "Cena roste s počtem úloh. Složité větvení se hůř udržuje. Bezplatný tarif zahrnuje 100 úloh měsíčně sdílených mezi automatizacemi Zap a akcemi serveru MCP.",
+   "reason": "Doplněn měsíční limit úloh v bezplatném tarifu.",
+   "sources": [
+    "https://help.zapier.com/hc/en-us/articles/32337438839565-What-s-included-in-Zapier-s-Free-plan"
+   ]
+  }
+ ]
+}

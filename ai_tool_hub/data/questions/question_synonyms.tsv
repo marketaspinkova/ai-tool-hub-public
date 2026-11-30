@@ -1,0 +1,9 @@
+# Words that mean the same in the example questions of list_questions.tsv, license_questions.tsv
+# and access_requests.tsv. One word per line: the word used in the examples, then the words that
+# stand for it, separated by tabs. Write them as questions use them (žádám, not žádat): they are
+# compared by lemma, which covers the other forms of the same person (potřebuji, potřebuju).
+licenci	přístup
+na	k	ke	pro	do
+chci	potřebuji
+prosím	žádám
+firemní	podnikovou

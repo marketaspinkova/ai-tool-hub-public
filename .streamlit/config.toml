@@ -1,0 +1,15 @@
+# Streamlit settings that apply wherever the app runs; secrets go to .streamlit/secrets.toml.
+
+[client]
+# Unexpected errors show a generic message in the browser; the details go to the server log only.
+showErrorDetails = "none"
+
+# Darker shades of the assistant avatar's color (#C9DD03), whose contrast is too low for these uses
+# (1.5:1 to white). Primary buttons have white text, which needs at least 4.5:1, and the color also
+# marks the focused input field, which needs at least 3:1 against the field (WCAG 1.4.11). Set for the
+# light and the dark theme separately, so the app still follows the user's system setting.
+[theme.light]
+primaryColor = "#5C6B00"  # 5.9:1 to white text
+
+[theme.dark]
+primaryColor = "#727C00"  # 4.57:1 to white text, 3.09:1 to the dark input field (#2D2B27)

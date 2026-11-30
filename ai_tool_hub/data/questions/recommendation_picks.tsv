@@ -1,0 +1,5 @@
+# Replies that pick one of the tools the last answer recommended, answered by the app with the reason
+# it was recommended, its license and the request button. One kind and its example questions per line,
+# separated by tabs; {tool} is a tool's name, other name or listed form. Compared like
+# access_requests.tsv. Only these replies count as a pick: "Kolik stojí Canva?" is a new question.
+pick	{tool}	A co {tool}?	Beru {tool}	Vyberu {tool}	Tedy {tool}	Zkusím {tool}

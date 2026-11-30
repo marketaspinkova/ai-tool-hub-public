@@ -1,0 +1,36 @@
+# One filter and one example question per line, separated by a tab.
+# Compared by Czech lemmas after the replacements in question_synonyms.tsv and without the words in
+# filler_words.tsv. {category} is one catalog category or a run of its words.
+# Filter names: all, licensed, free, paid, licensed_free, licensed_paid.
+all	Které nástroje máme v katalogu?
+all	Jaké nástroje máte na {category}?
+all	Které nástroje máte na {category}?
+all	Které nástroje máme na {category}?
+all	Vypište nástroje na {category}.
+all	Které nástroje máme?
+all	Jaké máte nástroje na {category}?
+all	Které nástroje jsou na {category}?
+all	Jaké nástroje jsou v kategorii {category}?
+all	Které nástroje patří do kategorie {category}?
+licensed	Na které nástroje máme firemní licenci?
+licensed	Které nástroje mají firemní licenci?
+licensed	Které nástroje na {category} máme s licencí?
+licensed	Jaké licencované nástroje máme na {category}?
+licensed	Na které nástroje máme licenci?
+licensed	Které nástroje máme s licencí?
+licensed	Které nástroje máme s firemní licencí?
+licensed	Které nástroje na {category} máme s firemní licencí?
+licensed	Na které nástroje na {category} máme licenci?
+licensed	Jaké nástroje máme licencované?
+free	Které nástroje jsou bezplatné?
+free	Jaké nástroje jsou bezplatné?
+free	Které nástroje na {category} jsou bezplatné?
+free	Vypište bezplatné nástroje.
+paid	Které nástroje jsou placené?
+paid	Jaké nástroje jsou placené?
+paid	Které nástroje na {category} jsou placené?
+paid	Vypište placené nástroje.
+licensed_free	Které bezplatné nástroje máme s firemní licencí?
+licensed_free	Které bezplatné nástroje na {category} máme s firemní licencí?
+licensed_paid	Které placené nástroje máme s firemní licencí?
+licensed_paid	Které placené nástroje na {category} máme s firemní licencí?

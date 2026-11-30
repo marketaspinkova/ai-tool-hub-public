@@ -1,0 +1,8 @@
+# A greeting or other small talk and its fixed reply, separated by a tab.
+# Questions are compared without diacritics, case and terminal punctuation.
+Ahoj	Dobrý den, s čím vám mohu pomoci v katalogu AI nástrojů?
+Dobrý den	Dobrý den, který nástroj vás zajímá?
+Jak se jmenuješ?	Jsem poradce AI Tool Hubu. Pomohu vám s výběrem nástroje nebo s informacemi o jeho licenci.
+Jak se jmenujete?	Jsem poradce AI Tool Hubu.
+Děkuji	Rádo se stalo.
+Díky	Rádo se stalo.

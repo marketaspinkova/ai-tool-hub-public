@@ -1,0 +1,10 @@
+# Model names and the AI assistant of their provider. One tool per line: the catalog name, then the
+# names and forms of its models, separated by tabs. A question naming a model ("Máme Opus?") is
+# about that tool, but the catalog records licenses for tools, not models, so the chat adds that the
+# model's availability under the license is not recorded. Names that are also common words are
+# listed only with the provider (Claude Haiku, Gemini Flash, Muse Spark).
+ChatGPT	GPT-6	GPT 6	GPT-6.1	GPT-6.2	GPT-5	GPT-5.5	GPT-6 Astra	GPT-6 Sol	GPT-6 Terra	GPT-6 Luna	Astra	Sol	Terra	Luna
+Claude	Claude Fable	Claude Opus	Claude Sonnet	Claude Haiku	Claude Mythos	Fable	Opus	Opusu	Opusem	Sonnet	Sonnetu	Sonnetem	Mythos	Mythosu
+Gemini	Gemini 4	Gemini 4 Carbon	Gemini 4 Neon	Gemini 4 Hydrogen	Gemini Flash	Gemini 3.8 Flash	Carbon	Carbonu	Neon	Neonu	Neonem	Hydrogen	Hydrogenu	Argon
+Meta AI	Muse	Muse Wonder	Muse Spark	Muse Ember
+Qwen	Qwen3	Qwen3.8

@@ -1,0 +1,5 @@
+# Requests for access to a tool or for a license. One kind and its example questions per line,
+# separated by tabs; {tool} is a tool's name, other name or listed form (vocabulary/tool_synonyms.tsv).
+# Questions are compared by Czech lemmas after the replacements in question_synonyms.tsv and
+# without the words in filler_words.tsv, so "Chtěla bych přístup do Notionu" fits "Chtěl bych licenci na {tool}".
+license_request	Chci licenci	Chci licenci na {tool}	Chci {tool}	Chtěl bych licenci	Chtěl bych licenci na {tool}	Prosím o licenci	Prosím o licenci na {tool}	Licenci	Licenci na {tool}	Kde najdu formulář?	Kde najdu formulář pro {tool}?
