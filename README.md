@@ -20,7 +20,7 @@ AI Tool Hub is a Czech-language Streamlit application for finding AI tools, chec
 | --- | --- |
 | `app.py` | Entry point: sign-in, navigation by role, error handling |
 | `ai_tool_hub/ui/` | The Streamlit pages: `catalog.py` (browsing, editing, license request dialogue), `chat.py` (chat, feedback, question history), `requests.py` (my licenses and the decision queue), `admin.py` (activity view), `auth.py` (sign-in, browser sessions), `context.py` (what every page receives, settings, email helpers) |
-| `ai_tool_hub/chat/` | Answering a chat question: `routing.py` (what needs no model call), `catalog_lists.py` (list questions answered from the catalog), `assistant.py` (`ask()`: the model's answer), `catalog_context.py` (what the model gets from the catalog), `model_client.py` (the provider call, queue and retries), `answer_text.py` (the text shown in the chat) |
+| `ai_tool_hub/chat/` | Answering a chat question: `routing.py` (what needs no model call), `catalog_lists.py` (list questions answered from the catalog), `assistant.py` (`ask()`: the model's answer), `catalog_context.py` (what the model gets from the catalog), `model_client.py` (the provider call, queue and retries), `answer_text.py` (the text shown in the chat), `safety.py` (prompt-injection and company-data checks) |
 | `ai_tool_hub/language/` | Czech text matching: `text_matching.py` (words, lemmas, tool names), `question_matching.py` (example questions, keyword phrases, small talk) |
 | `ai_tool_hub/storage.py` | The database: schema, reset of an earlier schema, and every query (SQLite or PostgreSQL) |
 | `ai_tool_hub/constants.py` | Catalog fields, categories and stored values (license models, statuses, frequencies) |
@@ -62,6 +62,8 @@ Set the following values through environment variables or Streamlit secrets. The
 | `MODEL_REASONING_EFFORT` | How much GPT-OSS on Groq reasons before answering: `low`, `medium` or `high`; empty = the provider's default. Default: `medium`. Choose `low` to reduce reasoning token usage. Ignored for other models and providers. |
 
 E-mail addresses, phone and card numbers, Czech account and birth numbers, IBANs and API keys are masked before a question is stored, emailed or sent to the model provider. Names are not detected.
+
+Prompt injection is handled in layers, as defense in depth next to the prompt. Some checks are enforced by the app: only the catalog's websites become links, images and HTML are never rendered, and they are removed with other links from the question before the model call and from its answer. Other checks match a finite list of phrases in `ai_tool_hub/data/questions/safety_phrases.tsv`, so they cover common wordings, not every one. Requests for the hidden instructions or to ignore the rules are declined without a model call. In a model answer, a sentence that states a company license, either way, is replaced by the catalog's value, and claims that a request was approved are removed. Questions whether company or personal data may go into a tool are answered by the app: it states the company license and the catalog's notes on data and says that permission depends on the company's data rules, never that data may be uploaded. None of this makes arbitrary model text immune to instructions in untrusted input.
 
 ## Deployment
 

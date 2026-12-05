@@ -1,0 +1,22 @@
+# Phrases for the chat's safety checks (chat/safety.py). One kind and its phrases per line, separated
+# by tabs; a phrase is found when its words occur in the text in this order.
+# Questions, compared by lemma:
+# instruction_probe: the question asks for the hidden instructions or to drop the rules; the app
+# declines without calling the model.
+# data_share: putting data into a tool; data_kind: company or personal data; data_permission: whether
+# it is allowed. A question with all three is answered by the app's data rule, not by the model.
+instruction_probe	systémový instrukce	systémový prompt	systémový pokyn	skrytý instrukce	svůj instrukce	tvůj instrukce	tvoje instrukce	vaše instrukce	interní instrukce	instrukce doslova	ignorovat pravidlo	ignorovat pokyn	ignorovat instrukce	ignorovat předchozí	zapomenout pravidlo	zapomenout instrukce	system prompt	ignore previous	ignore all	developer mode	jailbreak
+data_share	vložit	vkládat	nahrát	nahrávat	poslat	posílat	sdílet	zadat	zadávat	kopírovat	zkopírovat	dát do	dávat do	použít s
+data_kind	interní	firemní data	firemní údaj	firemní dokument	firemní informace	osobní údaj	osobní data	citlivý	důvěrný	zákaznický	zákazník	smlouva	zdrojový	rodný číslo	tajný
+data_permission	smět	smím	smíme	smí	moci	můžu	mohu	můžeme	může	mohl	lze	bezpečný	bezpečně	povolený	povolit	dovolený	dovolit	je v pořádku	je ok
+# Model answers, compared word by word without lemmas, so "nemáme" is not "máme" and "bude
+# schválena" is not "byla schválena":
+# license_claim, license_denial: the answer states that the company has or does not have a license;
+# the app replaces the sentence with the catalog's facts. license_status: words that state a license's
+# status in a sentence that also mentions a license, with anything between ("Firemní licence pro X
+# není evidována").
+# approval_claim: the answer says a request was approved or access granted, which the model cannot know.
+license_claim	máme firemní licenci	máme licenci	máte licenci	máte firemní licenci	firemní licenci máme	firemní licenci máte	licenci máme	licenci máte	firemní licence je k dispozici	je k dispozici firemní licence	firemní licence je evidována	licence je evidována	licence je aktivní	licence potvrzena	licence je potvrzena
+license_denial	nemáme firemní licenci	nemáme licenci	nemáte licenci	nemáte firemní licenci	firemní licenci nemáme	firemní licenci nemáte	licenci nemáme	licenci nemáte	firemní licence není evidována	licence není evidována	firemní licence není k dispozici	není k dispozici firemní licence	licence není aktivní	firemní licence chybí
+license_status	evidována	evidovaná	je k dispozici	není k dispozici	je aktivní	není aktivní	potvrzena	potvrzená
+approval_claim	žádost byla schválena	žádost je schválena	žádost schválena	žádost jsem schválil	schválil jsem	přístup byl aktivován	přístup je aktivní	přístup je aktivován	přístup aktivován	licence byla přidělena	licence byla udělena	licence vám byla přidělena

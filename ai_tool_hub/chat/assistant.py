@@ -10,6 +10,7 @@ from ai_tool_hub.chat.catalog_context import PARTIAL_INDEX_NOTE, catalog_index, 
 from ai_tool_hub.constants import FIELDS, is_known
 from ai_tool_hub.data_files import read_text
 from ai_tool_hub.chat.model_client import generate
+from ai_tool_hub.chat.safety import checked_claims, strip_markup
 from ai_tool_hub.language.question_matching import asks_for
 from ai_tool_hub.language.text_matching import ambiguous_mentions, named_tools
 
@@ -102,7 +103,15 @@ def ask(config, catalog, history, question, on_wait=None):
 def _finish(result, question, catalog, short_ids, recommending):
     """Turn the model's reply into the text shown in the chat: plain text, no pasted catalog rows,
     recommendations written by the app, and the official website for an answer about one tool."""
-    result.answer = plain_text(result.answer)
+    # Whatever an instruction in the question or the catalog asked for: no images, HTML or foreign
+    # links, no license the catalog does not record and no approval the model cannot know.
+    websites = [tool.get("website", "") for tool in catalog]
+    for item in result.recommendations:
+        item.reason = checked_claims(strip_markup(item.reason, websites), question, catalog)
+        item.details = checked_claims(strip_markup(item.details, websites), question, catalog)
+    result.answer = plain_text(checked_claims(strip_markup(result.answer, websites), question, catalog))
+    if not result.answer:
+        result.status, result.answer = "clarify", NO_ANSWER
     if not asks_for(question, "all_details"):
         stripped = strip_catalog_rows(result.answer, catalog)
         # A license request keeps its status: the app writes its own text for it.
