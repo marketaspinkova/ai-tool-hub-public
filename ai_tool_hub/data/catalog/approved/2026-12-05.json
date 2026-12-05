@@ -1,0 +1,61 @@
+{
+ "id": "catalog-review-2026-12-05",
+ "reviewed_at": "2026-12-05T02:10:24.128944+00:00",
+ "notes": [
+  "Schválené změny z kontroly katalogu 5. prosince 2026. Aktualizováno 5 polí u 4 nástrojů."
+ ],
+ "changes": [
+  {
+   "tool": "Canva",
+   "field": "description",
+   "before": "Online nástroj pro návrh prezentací, grafiky, příspěvků na sociální sítě a dokumentů s velkou knihovnou šablon. AI funkce (Magic Studio) navrhnou snímky a texty, vygenerují obrázky, odstraní pozadí, rozšíří fotografii a přeloží návrh.",
+   "after": "Online nástroj pro návrh prezentací, grafiky, příspěvků na sociální sítě a dokumentů s velkou knihovnou šablon. AI funkce (Magic Studio) navrhnou snímky a texty, vygenerují obrázky, odstraní pozadí, rozšíří fotografii a přeloží návrh. Prezentace lze stáhnout jako PDF Standard nebo PDF Print.",
+   "reason": "Doplněny možnosti exportu prezentace do PDF.",
+   "sources": [
+    "https://www.canva.com/create/pdf-maker/",
+    "https://www.canva.com/en_gb/help/download-notes/"
+   ]
+  },
+  {
+   "tool": "Midjourney",
+   "field": "description",
+   "before": "Generátor obrázků s vysokou estetickou kvalitou. Vytváří ilustrace, vizuální koncepty a fotorealistické scény z textu a referenčních obrázků.",
+   "after": "Generátor obrázků s vysokou estetickou kvalitou. Vytváří ilustrace, vizuální koncepty a fotorealistické scény z textu a referenčních obrázků. Obrázek lze animovat do pětisekundového videa, které lze dále prodlužovat.",
+   "reason": "Doplněna animace obrázků a prodlužování videa.",
+   "sources": [
+    "https://docs.midjourney.com/hc/en-us/articles/37460773864589-Video"
+   ]
+  },
+  {
+   "tool": "Ollama",
+   "field": "description",
+   "before": "Nástroj pro stahování a spouštění jazykových modelů lokálně jedním příkazem. Nabízí lokální API pro další aplikace.",
+   "after": "Nástroj pro stahování a spouštění jazykových modelů. Podporuje lokální i cloudové modely a nabízí lokální API pro další aplikace. Cloudové modely lze volat i přes lokální API, ale výpočet probíhá v cloudu.",
+   "reason": "Upřesněno, kde probíhá výpočet při volání lokálního API.",
+   "sources": [
+    "https://docs.ollama.com/cloud"
+   ]
+  },
+  {
+   "tool": "Ollama",
+   "field": "tips",
+   "before": "Zvolte velikost modelu podle dostupné paměti. Lokální API použijte pro prototypy, které nesmí posílat data mimo firmu.",
+   "after": "Zvolte velikost lokálního modelu podle dostupné paměti. Pokud data nesmějí opustit firmu, používejte lokální modely a vypněte cloudové funkce.",
+   "reason": "Doplněna možnost vypnout cloudové funkce pro čistě lokální provoz.",
+   "sources": [
+    "https://docs.ollama.com/faq"
+   ]
+  },
+  {
+   "tool": "GPT Image",
+   "field": "description",
+   "before": "Modely OpenAI pro generování a úpravy obrázků, dostupné v ChatGPT i přes API. Dobře zvládají text v obrázku a přesné úpravy podle zadání. V API navazují na DALL·E.",
+   "after": "Modely OpenAI pro generování a úpravy obrázků, dostupné v ChatGPT i přes API. Dobře zvládají text v obrázku a přesné úpravy podle zadání. V API navazují na DALL·E. V API jsou dostupné také varianty GPT-Image-2.6 Sunburst pro detailní tvorbu a úpravy a GPT-Image-2.6 Flare pro rychlé iterace.",
+   "reason": "Doplněny dvě varianty GPT-Image-2.6 dostupné v API.",
+   "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+    "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare"
+   ]
+  }
+ ]
+}

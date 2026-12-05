@@ -233,7 +233,7 @@
  {
   "name": "Canva",
   "category": "Prezentace",
-  "description": "Online nástroj pro návrh prezentací, grafiky, příspěvků na sociální sítě a dokumentů s velkou knihovnou šablon. AI funkce (Magic Studio) navrhnou snímky a texty, vygenerují obrázky, odstraní pozadí, rozšíří fotografii a přeloží návrh.",
+  "description": "Online nástroj pro návrh prezentací, grafiky, příspěvků na sociální sítě a dokumentů s velkou knihovnou šablon. AI funkce (Magic Studio) navrhnou snímky a texty, vygenerují obrázky, odstraní pozadí, rozšíří fotografii a přeloží návrh. Prezentace lze stáhnout jako PDF Standard nebo PDF Print.",
   "pricing": "Placený tarif",
   "company_license": "Ano",
   "price": "Business 250 USD za osobu ročně, Enterprise individuálně. Ceník 11/2026.",
@@ -288,7 +288,7 @@
  {
   "name": "GPT Image",
   "category": "Obrázky a design",
-  "description": "Modely OpenAI pro generování a úpravy obrázků, dostupné v ChatGPT i přes API. Dobře zvládají text v obrázku a přesné úpravy podle zadání. V API navazují na DALL·E.",
+  "description": "Modely OpenAI pro generování a úpravy obrázků, dostupné v ChatGPT i přes API. Dobře zvládají text v obrázku a přesné úpravy podle zadání. V API navazují na DALL·E. V API jsou dostupné také varianty GPT-Image-2.6 Sunburst pro detailní tvorbu a úpravy a GPT-Image-2.6 Flare pro rychlé iterace.",
   "pricing": "Freemium",
   "company_license": "Ne",
   "price": "",
@@ -310,7 +310,7 @@
  {
   "name": "Midjourney",
   "category": "Obrázky a design",
-  "description": "Generátor obrázků s vysokou estetickou kvalitou. Vytváří ilustrace, vizuální koncepty a fotorealistické scény z textu a referenčních obrázků.",
+  "description": "Generátor obrázků s vysokou estetickou kvalitou. Vytváří ilustrace, vizuální koncepty a fotorealistické scény z textu a referenčních obrázků. Obrázek lze animovat do pětisekundového videa, které lze dále prodlužovat.",
   "pricing": "Placený tarif",
   "company_license": "Ne",
   "price": "Basic 10 USD měsíčně nebo 96 USD ročně. Ceník 11/2026.",
@@ -673,11 +673,11 @@
  {
   "name": "Ollama",
   "category": "Jazykové modely",
-  "description": "Nástroj pro stahování a spouštění jazykových modelů lokálně jedním příkazem. Nabízí lokální API pro další aplikace.",
+  "description": "Nástroj pro stahování a spouštění jazykových modelů. Podporuje lokální i cloudové modely a nabízí lokální API pro další aplikace. Cloudové modely lze volat i přes lokální API, ale výpočet probíhá v cloudu.",
   "pricing": "Bezplatný",
   "company_license": "Ne",
   "price": "",
-  "tips": "Zvolte velikost modelu podle dostupné paměti. Lokální API použijte pro prototypy, které nesmí posílat data mimo firmu.",
+  "tips": "Zvolte velikost lokálního modelu podle dostupné paměti. Pokud data nesmějí opustit firmu, používejte lokální modely a vypněte cloudové funkce.",
   "limits": "Rychlost závisí na hardwaru. Ovládá se hlavně z příkazové řádky.",
   "website": "https://ollama.com"
  },

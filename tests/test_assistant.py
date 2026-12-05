@@ -285,7 +285,7 @@ class ModelCallTest(unittest.TestCase):
                                  [{"type": "string"}, {"type": "null"}])
                 self.assertNotIn("price", attributes["properties"])
                 self.assertEqual(gap["properties"]["missing_fields"]["items"], {"type": "string", "enum": fields})
-                self.assertEqual(answer.answer, "Pro prezentace doporučuji Canvu.")
+                self.assertEqual((answer.status, answer.answer), ("clarify", RECOMMENDATION_FALLBACK))
 
     def test_other_provider_model_combinations_keep_json_object_mode(self):
         for url, model in (("https://openrouter.ai/api/v1", "openai/gpt-oss-120b"),
@@ -459,11 +459,13 @@ class ModelCallTest(unittest.TestCase):
         failed = lambda generated: self.http_error(400, {"error": {
             "code": "json_validate_failed", "type": "invalid_request_error", "failed_generation": generated}})
         with patch("ai_tool_hub.chat.model_client.urlopen", side_effect=[failed(valid)]) as call:
-            self.assertEqual(ask(MODEL_CONFIG, CATALOG, [], "Co je nejlepší na prezentace?").answer, "Canva.")
+            self.assertEqual(ask(MODEL_CONFIG, CATALOG, [], "Co je nejlepší na prezentace?").answer,
+                             RECOMMENDATION_FALLBACK)
         self.assertEqual(call.call_count, 1)  # the generated JSON fits the schema: no second call
         with patch("ai_tool_hub.chat.model_client.urlopen",
                    side_effect=[failed('{"status": "answered", "answer": "Can'), model_reply(status="answered", answer="Gamma.")]) as call:
-            self.assertEqual(ask(MODEL_CONFIG, CATALOG, [], "Co je nejlepší na prezentace?").answer, "Gamma.")
+            self.assertEqual(ask(MODEL_CONFIG, CATALOG, [], "Co je nejlepší na prezentace?").answer,
+                             RECOMMENDATION_FALLBACK)
         self.assertEqual(call.call_count, 2)
         with patch("ai_tool_hub.chat.model_client.urlopen", side_effect=[failed(""), failed("")]) as call:
             with self.assertRaisesRegex(ValueError, "platném formátu"):
@@ -587,9 +589,9 @@ class PlainTextTest(unittest.TestCase):
 
     def test_model_answers_are_cleaned(self):
         with patch("ai_tool_hub.chat.model_client.urlopen") as call:
-            call.return_value = model_reply(status="answered", answer="Nejlepší je **Canva**.")
-            result = ask(MODEL_CONFIG, CATALOG, [], "Který nástroj je nejlepší na prezentace?")
-        self.assertEqual(result.answer, "Nejlepší je Canva.")
+            call.return_value = model_reply(status="answered", answer="**Codex** pomáhá s kódem.")
+            result = ask(MODEL_CONFIG, CATALOG, [], "Co umí Codex?")
+        self.assertEqual(result.answer, "Codex pomáhá s kódem.")
 
 
 class LicensedFirstAnswerTest(unittest.TestCase):
@@ -634,6 +636,22 @@ class RecommendationTest(unittest.TestCase):
                              recommendations=[{"tool_id": "1", "reason": "Rozvrhne snímky automaticky."}])
         self.assertEqual(result.answer.split("\n"), ["Na generování prezentací se hodí:",
                                                      "- Beautiful.ai (Placený tarif): Rozvrhne snímky automaticky."])
+
+    def test_recommendation_can_report_no_catalog_match(self):
+        question = "Který nástroj je nejlepší na tvorbu animovaného návodu k vázání uzlů?"
+        catalog = [*self.CATALOG, dict(self.CATALOG[0], id="uuid-test", name="Testovací nástroj",
+                                     description="TESTOVACÍ ZÁZNAM.")]
+        no_match = "Katalog neuvádí nástroj pro tvorbu animovaného návodu k vázání uzlů."
+        for status, answer, expected_status, expected in (
+            ("missing", no_match, "missing", no_match),
+            ("answered", "Testovací nástroj vytváří animované návody k vázání uzlů.",
+             "clarify", RECOMMENDATION_FALLBACK),
+        ):
+            with self.subTest(status=status), patch("ai_tool_hub.chat.model_client.urlopen") as call:
+                call.return_value = model_reply(status=status, answer=answer, recommendations=[])
+                result = ask(MODEL_CONFIG, catalog, [], question)
+            self.assertEqual((result.status, result.answer), (expected_status, expected))
+            self.assertEqual(result.recommendations, [])
 
     def test_answers_without_recommendations_are_unchanged(self):
         result, _ = self.ask("Co umí Gamma?", answer="Gamma vytváří prezentace z osnovy.")

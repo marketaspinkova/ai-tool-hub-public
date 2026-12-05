@@ -119,9 +119,9 @@ def _finish(result, question, catalog, short_ids, recommending):
         composed, picked = recommendation_text(result, catalog, short_ids)
         if composed:
             result.answer = composed
-        elif result.recommendations or catalog_like(result.answer):
-            # The model meant to recommend but gave no usable tool, or the answer reads like pasted catalog
-            # rows. A recognised question with a plain short answer ("Je Canva vhodná pro tisk?") is kept.
+        elif result.recommendations or catalog_like(result.answer) or (
+                recommending and not named_tools(question, catalog)):
+            # An unusable recommendation does not show that the catalog lacks a suitable tool.
             result.status, result.answer = "clarify", RECOMMENDATION_FALLBACK
     if not composed and result.status in ("answered", "missing"):
         # An answer about one tool points to its official website for more.
