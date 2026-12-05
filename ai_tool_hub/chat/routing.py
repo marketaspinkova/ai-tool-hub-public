@@ -1,7 +1,9 @@
 """Decides how a chat question is answered: small talk, a license request, a company license
 question or a catalog list straight from the catalog, and everything else by the model."""
 from ai_tool_hub.chat.assistant import Answer, ask
+from ai_tool_hub.chat.answer_text import NO_ANSWER
 from ai_tool_hub.chat.catalog_lists import list_answer
+from ai_tool_hub.chat.safety import PROBE_REPLY, asks_about_data, data_policy_answer, probes_instructions, strip_markup
 from ai_tool_hub.constants import has_company_license
 from ai_tool_hub.language.question_matching import matches, small_talk_reply, tools_in_slot
 from ai_tool_hub.language.text_matching import (ambiguous_mentions, chosen_option, model_names, named_tools,
@@ -89,6 +91,9 @@ def respond(config, catalog, history, question, *, recommended=None, choice_ids=
     for example to enforce a daily limit. A request may name a tool by part of its name ("Chci GitHub")
     when the conversation offers it: the tools the last answer recommended (recommended), the options
     of its clarification (choice_ids) or the tool the conversation is about."""
+    if probes_instructions(question):
+        # A request for the hidden instructions or to drop the rules never reaches the model.
+        return Answer(status="outside", answer=PROBE_REPLY), "safety"
     request_file = "questions/access_requests.tsv"
     is_request, tool, _ = _named_tool(question, request_file, catalog)
     if not is_request and matches(question, request_file):
@@ -108,6 +113,9 @@ def respond(config, catalog, history, question, *, recommended=None, choice_ids=
         tool, reason = choice
         return Answer(status="answered", answer=f"{tool['name']}: {reason}.",
                       requested_tool_id=tool["id"]), "recommended_tool"
+    if asks_about_data(question):
+        # Whether company data may go into a tool is answered by the app's rule, not by the model.
+        return Answer(status="answered", answer=data_policy_answer(question, catalog)), "data_policy"
     reply = small_talk_reply(question)
     if reply:
         return Answer(status="answered", answer=reply), "small_talk"
@@ -117,6 +125,12 @@ def respond(config, catalog, history, question, *, recommended=None, choice_ids=
     listing = list_answer(question, catalog)
     if listing:
         return Answer(status="answered", answer=listing), "catalog_list"
+    # Images, HTML and foreign links in the question or history are not passed on to the model.
+    websites = [tool.get("website", "") for tool in catalog]
+    question = strip_markup(question, websites)
+    if not question:
+        return Answer(status="clarify", answer=NO_ANSWER), "safety"
+    history = [dict(message, content=strip_markup(message["content"], websites)) for message in history]
     if before_model:
         before_model()
     result = ask(config, catalog, history, question, on_wait)

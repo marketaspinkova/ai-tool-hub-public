@@ -21,7 +21,7 @@ COLUMN_LABELS = {
 # How the chat produced an answer (route) and how it ended (outcome), as the administrator reads them.
 ROUTES = {"model": "Jazykový model", "catalog_list": "Seznam z katalogu", "company_license": "Licence z katalogu",
           "license_request": "Žádost o licenci", "recommended_tool": "Vybraný nástroj", "small_talk": "Konverzace",
-          "limit": "Denní limit"}
+          "safety": "Ochrana bez modelu", "data_policy": "Pravidla pro data", "limit": "Denní limit"}
 OUTCOMES = {"answered": "Zodpovězeno", "clarify": "Doptání", "missing": "Údaj chybí", "outside": "Mimo téma",
             "unclear": "Nejasný záměr", "license_request": "Žádost o licenci", "error": "Chyba", "limit": "Limit"}
 
