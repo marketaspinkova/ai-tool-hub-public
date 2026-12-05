@@ -269,7 +269,8 @@ MIGRATIONS = [("base-2", _create_base), ("model-names-3", _model_names_3),
               ("catalog-review-2026-11-29", _approved_review("2026-11-29.json")), ("gap-events", _gap_events),
               ("other-categories", _other_categories), ("feedback-answers", _feedback_answers),
               ("reset-history-2026-11-29", _reset_history),
-              ("catalog-review-2026-11-30", _approved_review("2026-11-30.json")), ("manual-edits", _manual_edits)]
+              ("catalog-review-2026-11-30", _approved_review("2026-11-30.json")), ("manual-edits", _manual_edits),
+              ("catalog-review-2026-12-05", _approved_review("2026-12-05.json"))]
 SCHEMA_REVISION = MIGRATIONS[-1][0]
 
 
